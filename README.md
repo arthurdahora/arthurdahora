@@ -1,5 +1,5 @@
 ## 👋
-Computer Science at UFSM.
+Computer Science student at UFSM.
 
 Currently learning C, Python, Algorithms and Data Structures.
 

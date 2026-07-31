@@ -1,5 +1,6 @@
 ## 👋
 Computer Science at UFSM.
+
 Currently learning C, Python, Algorithms and Data Structures.
 
 ## 👨‍💻Tecnologias

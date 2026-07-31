@@ -1,10 +1,10 @@
 ## 👋
-Estudante de Ciência da Computação na Universidade Federal de Santa Maria.
-Atualmente aprendendo C.
+Computer Science at UFSM.
+Currently learning C, Python, Algorithms and Data Structures.
 
 ## 👨‍💻Tecnologias
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white)
+
 
 ## 📫Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthurtrindadedahora/)

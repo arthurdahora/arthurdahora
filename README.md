@@ -1,29 +1,27 @@
-## 👋
-Computer Science student at UFSM.
+# Hi, I'm Arthur 👋
 
-Currently learning C, Python, Algorithms and Data Structures.
+Computer Science student at **UFSM** (Federal University of Santa Maria), Brazil — currently in my 2nd semester.
 
-## 👨‍💻Tecnologias
+---
+
+## 🚀 Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [**Soluções de Maratona**](https://github.com/arthurdahora/Solucoes-de-Maratona) | Problem solutions organized by platform and difficulty | `C` `C++` `Python` |
+
+---
+
+## 🛠️ Tech
+
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+---
 
-## 📫Contato
+## 📫 Contact
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthurtrindadedahora/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arthurtrindadedahora@gmail.com)
-
-
-
-<!--
-**trindady/trindady** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/atdahora/)

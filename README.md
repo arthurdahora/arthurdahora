@@ -9,6 +9,7 @@ Computer Science student at **UFSM** (Federal University of Santa Maria), Brazil
 | Project | Description | Stack |
 |---|---|---|
 | [**Soluções de Maratona**](https://github.com/arthurdahora/Solucoes-de-Maratona) | Problem solutions organized by platform and difficulty | `C` `C++` `Python` |
+| [**Carteira de Investimentos**](https://github.com/arthurdahora/carteira-investimentos) | Terminal app to track a portfolio's assets, average cost and returns | `C` |
 
 ---
 
